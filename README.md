@@ -49,7 +49,7 @@ I care deeply about architectural simplicity, clean automation, and making compl
       <h3 align="center">CosmicWave</h3>
       <div align="center">
         <a href="https://github.com/huement/CosmicWave" target="_blank">
-          <img src="https://raw.githubusercontent.com/huement/CosmicWave/refs/heads/main/preview.png" width="400" alt="CosmicWave Project"/>
+          <img src="https://opengraph.githubassets.com/9630be97424ed180b11ba70a8c3c9a517afb7883788fd69176389dc23cad95af/huement/CosmicWave" width="400" alt="CosmicWave Project"/>
         </a>
         <p>
           <a href="https://github.com/huement/CosmicWave" target="_blank">
