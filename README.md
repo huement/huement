@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🎃 Huement // Solo Engineering & Open Source 👻</h1>
+  <h1>🎃 Huement || Bright Engineering 👻</h1>
   <p>
     <strong>Full-Stack Systems Engineer • Open-Source Builder • Indie Game Dev</strong>
   </p>
@@ -281,8 +281,6 @@ I care deeply about architectural simplicity, clean automation, and making compl
 
   <br clear="left"/>
 </div>
-
----
 
 <h2>
   <img width="24" src="https://cdn-icons-png.flaticon.com/512/4946/4946348.png" alt="Stats">&nbsp;&nbsp;GitHub Activity
