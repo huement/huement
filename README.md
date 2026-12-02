@@ -30,75 +30,6 @@ I care deeply about architectural simplicity, clean automation, and making compl
 </h2>
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Arcanum (Godot RPG)</h3>
-      <div align="center">
-        <a href="https://github.com/huement/cotu" target="_blank">
-          <img src="https://repository-images.githubusercontent.com/1232310118/f74993b9-5190-405e-bda8-462fcdcfca72" width="400" alt="COTU Godot RPG"/>
-        </a>
-        <p>
-          <a href="https://github.com/huement/cotu" target="_blank">
-            <img src="https://img.shields.io/badge/Code-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="COTU Repo"/>
-          </a>
-        </p>
-        <p><strong>Shared of the Arcanum</strong> — An original RPG built in Godot, tackling custom state machines, combat systems, world tooling, and game loop architecture.</p>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">CosmicWave</h3>
-      <div align="center">
-        <a href="https://github.com/huement/CosmicWave" target="_blank">
-          <img src="https://raw.githubusercontent.com/huement/CosmicWave/refs/heads/main/cosmic_preview.jpg" width="400" alt="CosmicWave Project"/>
-        </a>
-        <p>
-          <a href="https://github.com/huement/CosmicWave" target="_blank">
-            <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="CosmicWave Repo"/>
-          </a>
-        </p>
-        <p><strong>CosmicWave</strong> — Universal Web Component. Procedural SVG generator for creating smooth, lightweight animated wave backgrounds anywhere on the web.</p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">statamic-ytlistr</h3>
-      <div align="center">
-        <a href="https://github.com/huement/statamic-ytlistr" target="_blank">
-          <img src="https://raw.githubusercontent.com/huement/statamic-ytlistr/refs/heads/main/preview.png" width="400" alt="statamic-ytlistr Plugin"/>
-        </a>
-        <p>
-          <a href="https://github.com/huement/statamic-ytlistr" target="_blank">
-            <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="statamic-ytlistr Plugin"/>
-          </a>
-        </p>
-        <p><strong>statamic-ytlistr</strong> — Open-source Statamic CMS addon for fetching and rendering YouTube channel feeds via Antlers or Blade templates.</p>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">Explore More Code</h3>
-      <div align="center">
-        <p>Browse my repositories for additional CLI utilities, AI tooling, and full-stack experiments across:</p>
-        <p>
-          <img src="https://img.shields.io/badge/Full--Stack-Web-2dcba0?style=flat-square&logo=laravel&logoColor=white" alt="Full-Stack Web"/>
-          <img src="https://img.shields.io/badge/Backend-Services-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Backend Services"/>
-          <img src="https://img.shields.io/badge/DevOps-Automation-326CE5?style=flat-square&logo=docker&logoColor=white" alt="DevOps Tools"/>
-        </p>
-        <a href="https://github.com/huement?tab=repositories" target="_blank">
-          <img src="https://img.shields.io/badge/View%20All%20Repositories-212121?style=for-the-badge&logo=github&logoColor=white" alt="View All"/>
-        </a>
-      </div>
-    </td>
-  </tr>
-</table>
-
----
-
-<h2>
-  <img width="24" src="https://cdn-icons-png.flaticon.com/512/6295/6295417.png" alt="Skills">&nbsp;&nbsp;Technical Stack
-</h2>
-
-<table>
   <!-- Row 1: Core Languages -->
   <tr>
     <td align="center" width="96">
@@ -166,7 +97,7 @@ I care deeply about architectural simplicity, clean automation, and making compl
       <br>PostgreSQL
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/postgresql.svg" alt="PGVector" width="48" height="48" style="filter: hue-rotate(140deg);" />
+      <img src="https://api.iconify.design/logos/postgresql.svg" alt="PGVector" width="48" height="48" />
       <br>PGVector
     </td>
     <td align="center" width="96">
@@ -202,7 +133,7 @@ I care deeply about architectural simplicity, clean automation, and making compl
       <br>Processing
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/apple.svg" alt="iOS" width="48" height="48" style="filter: invert(80%);" />
+      <img src="https://api.iconify.design/simple-icons/apple.svg?color=%238E96A0" alt="iOS" width="48" height="48" />
       <br>iOS
     </td>
     <td align="center" width="96">
@@ -226,7 +157,7 @@ I care deeply about architectural simplicity, clean automation, and making compl
       <br>Sass
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/simple-icons:daisyui.svg?color=%231AD1A5" alt="DaisyUI" width="48" height="48" />
+      <img src="https://api.iconify.design/simple-icons/daisyui.svg?color=%231AD1A5" alt="DaisyUI" width="48" height="48" />
       <br>DaisyUI
     </td>
     <td align="center" width="96">
@@ -234,35 +165,35 @@ I care deeply about architectural simplicity, clean automation, and making compl
       <br>PostCSS
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/stylelint.svg" alt="Stylelint" width="48" height="48" style="filter: invert(80%);" />
+      <img src="https://api.iconify.design/simple-icons/stylelint.svg?color=%238E96A0" alt="Stylelint" width="48" height="48" />
       <br>Stylelint
     </td>
   </tr>
   
-  <!-- Row 6: Intelligent Systems & AI Foundations -->
+  <!-- Row 6: Intelligent Systems, 3D & AI Foundations -->
   <tr>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/google-gemini.svg" alt="Gemini AI" width="48" height="48" />
       <br>Gemini
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/openai-icon.svg" alt="OpenAI" width="48" height="48" style="filter: invert(80%);" />
+      <img src="https://api.iconify.design/simple-icons/openai.svg?color=%238E96A0" alt="OpenAI" width="48" height="48" />
       <br>OpenAI
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/simple-icons:onnx.svg?color=%23005CED" alt="ONNX" width="48" height="48" />
+      <img src="https://api.iconify.design/simple-icons/onnx.svg?color=%23005CED" alt="ONNX" width="48" height="48" />
       <br>ONNX
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/lucide:terminal.svg?color=%234AF626" alt="Textual CLI" width="48" height="48" />
-      <br>Textual CLI
+      <img src="https://api.iconify.design/simple-icons/threedotjs.svg?color=%238E96A0" alt="Three.js" width="48" height="48" />
+      <br>Three.js
     </td>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/claude-icon.svg" alt="Claude" width="48" height="48" />
       <br>Claude
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/anthropic-icon.svg" alt="Anthropic" width="48" height="48" style="filter: invert(80%);" />
+      <img src="https://api.iconify.design/simple-icons/anthropic.svg?color=%23D97757" alt="Anthropic" width="48" height="48" />
       <br>Anthropic
     </td>
   </tr>
@@ -295,7 +226,6 @@ I care deeply about architectural simplicity, clean automation, and making compl
     </td>
   </tr>
 </table>
-
 ---
 
 <h2>
