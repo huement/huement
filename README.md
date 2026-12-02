@@ -32,17 +32,17 @@ I care deeply about architectural simplicity, clean automation, and making compl
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">COTU (Godot RPG)</h3>
+      <h3 align="center">Arcanum (Godot RPG)</h3>
       <div align="center">
         <a href="https://github.com/huement/cotu" target="_blank">
-          <img src="https://raw.githubusercontent.com/huement/cotu/refs/heads/main/preview.png" width="400" alt="COTU Godot RPG"/>
+          <img src="https://repository-images.githubusercontent.com/1232310118/f74993b9-5190-405e-bda8-462fcdcfca72" width="400" alt="COTU Godot RPG"/>
         </a>
         <p>
           <a href="https://github.com/huement/cotu" target="_blank">
             <img src="https://img.shields.io/badge/Code-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="COTU Repo"/>
           </a>
         </p>
-        <p><strong>COTU</strong> — An original RPG built in Godot, tackling custom state machines, combat systems, world tooling, and game loop architecture.</p>
+        <p><strong>Shared of the Arcanum</strong> — An original RPG built in Godot, tackling custom state machines, combat systems, world tooling, and game loop architecture.</p>
       </div>
     </td>
     <td width="50%">
@@ -56,7 +56,7 @@ I care deeply about architectural simplicity, clean automation, and making compl
             <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="CosmicWave Repo"/>
           </a>
         </p>
-        <p><strong>CosmicWave</strong> — Procedural SVG generator for creating smooth, lightweight animated wave backgrounds anywhere on the web.</p>
+        <p><strong>CosmicWave</strong> — Universal Web Component. Procedural SVG generator for creating smooth, lightweight animated wave backgrounds anywhere on the web.</p>
       </div>
     </td>
   </tr>
