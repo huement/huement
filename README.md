@@ -23,8 +23,6 @@ I care deeply about architectural simplicity, clean automation, and making compl
 * **🛠️ Focus Areas:** End-to-end web architecture (Laravel, Django, Go, Vue/React), geospatial & vector databases (PostgreSQL/PGVector), mobile shells (Capacitor), and automated CI/CD pipelines.
 * **🎥 Content & OSS:** Sharing code deep-dives on [YouTube (@barebonescode)](https://youtube.com/@barebonescode), writing at [huement.com](https://huement.com), and maintaining open-source developer tools.
 
----
-
 <h2>
   <img width="24" src="https://cdn-icons-png.flaticon.com/512/9464/9464788.png" alt="Projects">&nbsp;&nbsp;Featured Projects
 </h2>
@@ -226,7 +224,6 @@ I care deeply about architectural simplicity, clean automation, and making compl
     </td>
   </tr>
 </table>
----
 
 <h2>
   <img width="24" src="https://cdn-icons-png.flaticon.com/512/18699/18699111.png" alt="Expertise">&nbsp;&nbsp;What I Build
