@@ -1,44 +1,105 @@
 <div align="center">
-  <h1>🎃 Huement Readme 👻</h1>
+  <h1>🎃 Huement // Solo Engineering & Open Source 👻</h1>
+  <p>
+    <strong>Full-Stack Systems Engineer • Open-Source Builder • Indie Game Dev</strong>
+  </p>
   <p>
     <a href="https://huement.github.io/iRock" target="_blank"><img src="https://img.shields.io/badge/FullStack-Developer-2dcba0?style=for-the-badge&logo=typescript&logoColor=white" alt="FullStack Developer"/></a>
-    <a href="https://huement.com" target="_blank"><img src="https://img.shields.io/badge/Blog-Awesomeness-520099?style=for-the-badge&logo=go&logoColor=white" alt="Blog Author"/></a>
+    <a href="https://huement.com" target="_blank"><img src="https://img.shields.io/badge/Tech_Blog-huement.com-520099?style=for-the-badge&logo=go&logoColor=white" alt="Tech Blog"/></a>
     <a href="https://youtube.com/@barebonescode" target="_blank"><img src="https://img.shields.io/badge/YouTube-barebonescode-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Creator"/></a>
+    <a href="https://ko-fi.com/U1A7222617" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-Support_OSS-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"/></a>
   </p>
 </div>
 
 <h2>
-  <img width="24" src="https://cdn-icons-png.flaticon.com/512/3001/3001758.png" alt="About">&nbsp;&nbsp;About
+  <img width="24" src="https://cdn-icons-png.flaticon.com/512/3001/3001758.png" alt="About">&nbsp;&nbsp;About Me
 </h2>
 
-Huement is a specialized engineering practice focused on delivering clean, automated digital products and reliable infrastructure.
+**Huement is a one-man show**—just me building open-source tools, shipping full-stack applications, tinkering with game dev, and documenting what I learn along the way. 
 
-- **FullStack**: Builds that are stunning by design, performant under pressure, and inherently accessible to everyone.
-- **Mobile**: Crafting intuitive, natural-feeling applications that prioritize mobile user experience.
-- **Backend**: Designing secure, scalable APIs and systems with a focus on location and geospatial queries.
-- **DevOps**: Automating deployment pipelines to eliminate repetitive overhead and maximize efficiency.
+I care deeply about architectural simplicity, clean automation, and making complex systems feel effortless to use. Whether I'm architecting geospatial backends, building cross-platform mobile apps, or scripting game mechanics in Godot, I focus on pragmatic engineering that holds up in production.
 
-Driven by a genuine curiosity for how things work—and how they can work better, Huement is all about finding the perfect balance between architectural simplicity and technical effectiveness.
-
----
-
-## ⚡ SUPPORT_PROTOCOL // TRANSMISSION_FINANCE
-
-<p align="center">
-  <strong>Creating open-source software takes A LOT of behind-the-scenes hours. If anything in the codebase brings value to your network stack, consider initializing a coffee deployment.</strong><br><br>
-  <a href='https://ko-fi.com/U1A7222617' target='_blank'>
-    <img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' />
-  </a>
-</p>
+* **💼 Currently:** Actively looking for my next **Full-Stack / Backend Engineering role** (also open to select client work if the project is a great fit).
+* **🛠️ Focus Areas:** End-to-end web architecture (Laravel, Django, Go, Vue/React), geospatial & vector databases (PostgreSQL/PGVector), mobile shells (Capacitor), and automated CI/CD pipelines.
+* **🎥 Content & OSS:** Sharing code deep-dives on [YouTube (@barebonescode)](https://youtube.com/@barebonescode), writing at [huement.com](https://huement.com), and maintaining open-source developer tools.
 
 ---
 
 <h2>
-  <img width="24" src="https://cdn-icons-png.flaticon.com/512/6295/6295417.png" alt="Skills">&nbsp;&nbsp;Technical Skills
+  <img width="24" src="https://cdn-icons-png.flaticon.com/512/9464/9464788.png" alt="Projects">&nbsp;&nbsp;Featured Projects
 </h2>
 
 <table>
-  <!-- Row 1: Core Architecture & Languages -->
+  <tr>
+    <td width="50%">
+      <h3 align="center">COTU (Godot RPG)</h3>
+      <div align="center">
+        <a href="https://github.com/huement/cotu" target="_blank">
+          <img src="https://raw.githubusercontent.com/huement/cotu/refs/heads/main/preview.png" width="400" alt="COTU Godot RPG"/>
+        </a>
+        <p>
+          <a href="https://github.com/huement/cotu" target="_blank">
+            <img src="https://img.shields.io/badge/Code-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="COTU Repo"/>
+          </a>
+        </p>
+        <p><strong>COTU</strong> — An original RPG built in Godot, tackling custom state machines, combat systems, world tooling, and game loop architecture.</p>
+      </div>
+    </td>
+    <td width="50%">
+      <h3 align="center">CosmicWave</h3>
+      <div align="center">
+        <a href="https://github.com/huement/CosmicWave" target="_blank">
+          <img src="https://raw.githubusercontent.com/huement/CosmicWave/refs/heads/main/preview.png" width="400" alt="CosmicWave Project"/>
+        </a>
+        <p>
+          <a href="https://github.com/huement/CosmicWave" target="_blank">
+            <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="CosmicWave Repo"/>
+          </a>
+        </p>
+        <p><strong>CosmicWave</strong> — Procedural SVG generator for creating smooth, lightweight animated wave backgrounds anywhere on the web.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">statamic-ytlistr</h3>
+      <div align="center">
+        <a href="https://github.com/huement/statamic-ytlistr" target="_blank">
+          <img src="https://raw.githubusercontent.com/huement/statamic-ytlistr/refs/heads/main/preview.png" width="400" alt="statamic-ytlistr Plugin"/>
+        </a>
+        <p>
+          <a href="https://github.com/huement/statamic-ytlistr" target="_blank">
+            <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="statamic-ytlistr Plugin"/>
+          </a>
+        </p>
+        <p><strong>statamic-ytlistr</strong> — Open-source Statamic CMS addon for fetching and rendering YouTube channel feeds via Antlers or Blade templates.</p>
+      </div>
+    </td>
+    <td width="50%">
+      <h3 align="center">Explore More Code</h3>
+      <div align="center">
+        <p>Browse my repositories for additional CLI utilities, AI tooling, and full-stack experiments across:</p>
+        <p>
+          <img src="https://img.shields.io/badge/Full--Stack-Web-2dcba0?style=flat-square&logo=laravel&logoColor=white" alt="Full-Stack Web"/>
+          <img src="https://img.shields.io/badge/Backend-Services-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Backend Services"/>
+          <img src="https://img.shields.io/badge/DevOps-Automation-326CE5?style=flat-square&logo=docker&logoColor=white" alt="DevOps Tools"/>
+        </p>
+        <a href="https://github.com/huement?tab=repositories" target="_blank">
+          <img src="https://img.shields.io/badge/View%20All%20Repositories-212121?style=for-the-badge&logo=github&logoColor=white" alt="View All"/>
+        </a>
+      </div>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2>
+  <img width="24" src="https://cdn-icons-png.flaticon.com/512/6295/6295417.png" alt="Skills">&nbsp;&nbsp;Technical Stack
+</h2>
+
+<table>
+  <!-- Row 1: Core Languages -->
   <tr>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/php.svg" alt="PHP 8" width="48" height="48" />
@@ -105,10 +166,6 @@ Driven by a genuine curiosity for how things work—and how they can work better
       <br>PostgreSQL
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/graphql.svg" alt="GraphQL" width="48" height="48" />
-      <br>GraphQL
-    </td>
-    <td align="center" width="96">
       <img src="https://api.iconify.design/logos/postgresql.svg" alt="PGVector" width="48" height="48" style="filter: hue-rotate(140deg);" />
       <br>PGVector
     </td>
@@ -119,6 +176,10 @@ Driven by a genuine curiosity for how things work—and how they can work better
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/redis.svg" alt="Redis" width="48" height="48" />
       <br>Redis
+    </td>
+    <td align="center" width="96">
+      <img src="https://api.iconify.design/logos/git-icon.svg" alt="Git" width="48" height="48" />
+      <br>Git
     </td>
   </tr>
 
@@ -142,7 +203,7 @@ Driven by a genuine curiosity for how things work—and how they can work better
     </td>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/apple.svg" alt="iOS" width="48" height="48" style="filter: invert(80%);" />
-      <br>Apple
+      <br>iOS
     </td>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/android-icon.svg" alt="Android" width="48" height="48" />
@@ -185,8 +246,8 @@ Driven by a genuine curiosity for how things work—and how they can work better
       <br>Gemini
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/openai-icon.svg" alt="Open AI" width="48" height="48" style="filter: invert(80%);" />
-      <br>OpenAi
+      <img src="https://api.iconify.design/logos/openai-icon.svg" alt="OpenAI" width="48" height="48" style="filter: invert(80%);" />
+      <br>OpenAI
     </td>
     <td align="center" width="96">
       <img src="https://api.iconify.design/simple-icons:onnx.svg?color=%23005CED" alt="ONNX" width="48" height="48" />
@@ -194,7 +255,7 @@ Driven by a genuine curiosity for how things work—and how they can work better
     </td>
     <td align="center" width="96">
       <img src="https://api.iconify.design/lucide:terminal.svg?color=%234AF626" alt="Textual CLI" width="48" height="48" />
-      <br>Textual AI
+      <br>Textual CLI
     </td>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/claude-icon.svg" alt="Claude" width="48" height="48" />
@@ -206,7 +267,7 @@ Driven by a genuine curiosity for how things work—and how they can work better
     </td>
   </tr>
 
-  <!-- Row 7: Design Systems, Production & Workflows -->
+  <!-- Row 7: Design Systems & Media Workflows -->
   <tr>
     <td align="center" width="96">
       <img src="https://api.iconify.design/logos/figma.svg" alt="Figma" width="48" height="48" />
@@ -229,87 +290,73 @@ Driven by a genuine curiosity for how things work—and how they can work better
       <br>After Effects
     </td>
     <td align="center" width="96">
-      <img src="https://api.iconify.design/logos/git-icon.svg" alt="Git" width="48" height="48" />
-      <br>Git
+      <img src="https://api.iconify.design/logos/linux-tux.svg" alt="Linux" width="48" height="48" />
+      <br>Linux
     </td>
   </tr>
 </table>
+
+---
 
 <h2>
-  <img width="24" src="https://cdn-icons-png.flaticon.com/512/9464/9464788.png" alt="Projects">&nbsp;&nbsp;Featured Projects
+  <img width="24" src="https://cdn-icons-png.flaticon.com/512/18699/18699111.png" alt="Expertise">&nbsp;&nbsp;What I Build
 </h2>
 
-<table>
-  <tr>
-	  <td width="50%">
-	      <h3 align="center">CosmicWave</h3>
-	      <div align="center">
-	        <a href="https://github.com/huement/CosmicWave" target="_blank">
-	          <img src="https://raw.githubusercontent.com/huement/CosmicWave/refs/heads/main/preview.png" width="400" alt="Catalyst Project"/>
-	        </a>
-	        <p>
-	          <a href="https://github.com/huement/CosmicWave" target="_blank">
-	            <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="CosmicWave Repo"/>
-	          </a>
-	        </p>
-	        <p><strong>CosmicWave</strong> - Generating SVGs that create cool animated waves anywhere you need them.</p>
-	      </div>
-	    </td>
-	    </td>
-  <td width="50%">
-	  <h3 align="center">tts-blendr</h3>
-	  <div align="center">
-	    <a href="https://github.com/huement/tts-blendr" target="_blank">
-	      <img src="https://raw.githubusercontent.com/huement/tts-blendr/refs/heads/main/preview.png" width="400" alt="tts-blendr Project"/>
-	    </a>
-	    <p>
-	      <a href="https://github.com/huement/tts-blendr" target="_blank">
-	        <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="tts-blendr Repo"/>
-	      </a>
-	    </p>
-	    <p><strong>tts-blendr</strong> - Textual TUI for blending multiple Kokoro-ONNX voices into unique AI speech.</p>
-	  </div>
-  </td>
-    
-  </tr>
-  <tr>
-     <td width="50%">
-         <h3 align="center">statamic-ytlistr</h3>
-         <div align="center">
-           <a href="https://github.com/huement/statamic-ytlistr" target="_blank">
-             <img src="https://raw.githubusercontent.com/huement/statamic-ytlistr/refs/heads/main/preview.png" width="400" alt="statamic-ytlistr Plugin"/>
-           </a>
-           <p>
-             <a href="https://github.com/huement/statamic-ytlistr" target="_blank">
-               <img src="https://img.shields.io/badge/Code-00ADD8?style=for-the-badge&logo=github&logoColor=white" alt="statamic-ytlistr Plugin"/>
-             </a>
-           </p>
-           <p><strong>statamic-ytlistr</strong> - Statamic Plugin for displaying a channel's YouTube Videos. Easily use Antlers or Blade templates </p>
-         </div>
-       </td>
-       </td>
-    <td width="50%">
-      <h3 align="center">Explore More Projects</h3>
-      <div align="center">
-        <p>Check out my repositories for more projects showcasing my skills in:</p>
-        <p>
-          <img src="https://img.shields.io/badge/Mobile-Development-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Mobile Development"/>
-          <img src="https://img.shields.io/badge/Backend-Services-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Backend Services"/>
-          <img src="https://img.shields.io/badge/DevOps-Tools-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="DevOps Tools"/>
-        </p>
-        <a href="https://github.com/huement?tab=repositories" target="_blank">
-          <img src="https://img.shields.io/badge/View%20All%20Repositories-212121?style=for-the-badge&logo=github&logoColor=white" alt="View All"/>
-        </a>
-      </div>
-    </td>
-  </tr>
-</table>
+<div>
+  <div>
+    <img align="left" width="130" src="https://cdn-icons-png.flaticon.com/512/18146/18146504.png" alt="Full-Stack Engineering" />
+    <h3 align="right">⚙️ Full-Stack Systems Engineering</h3>
+    <p align="right">
+      End-to-end web architecture built with <strong>Laravel (PHP)</strong>, <strong>Django (Python)</strong>, and <strong>Go</strong>.<br>
+      Fast, state-driven interfaces using <strong>Vue 3, React, TypeScript</strong>, and modern CSS.<br>
+      Geospatial data modeling and AI vector search with <strong>PostgreSQL, PostGIS</strong>, and <strong>PGVector</strong>.<br>
+      Scalable REST and <strong>GraphQL</strong> APIs designed for maintainability under real-world load.
+    </p>
+  </div>
+
+  <br clear="right"/>
+
+  <div>
+    <img align="right" width="130" src="https://cdn-icons-png.flaticon.com/512/18122/18122520.png" alt="Mobile Development" />
+    <h3>📱 Cross-Platform Mobile Development</h3>
+    <ul>
+      <li>Shipping native iOS and Android apps powered by <strong>Apache Capacitor</strong>.</li>
+      <li>Bridging reactive web architectures (Vue, React) into responsive native shells.</li>
+      <li>Writing custom native device integrations and optimizing mobile touch performance.</li>
+    </ul>
+  </div>
+
+  <br clear="left"/>
+
+  <div>
+    <img align="left" width="130" src="https://cdn-icons-png.flaticon.com/512/18122/18122510.png" alt="Backend & DevOps" />
+    <h3 align="right">🚀 Backend Services & DevOps Automation</h3>
+    <p align="right">
+      High-throughput microservices, background workers, and CLI tooling in <strong>Go</strong> and <strong>Python</strong>.<br>
+      Containerized deployments with <strong>Docker</strong>, <strong>AWS</strong>, and <strong>Redis</strong> caching layers.<br>
+      Automated CI/CD workflows that eliminate manual release overhead.
+    </p>
+  </div>
+  
+  <br clear="right"/>
+
+  <div>
+    <img align="right" width="130" src="https://cdn-icons-png.flaticon.com/512/18122/18122662.png" alt="UI Engineering" />
+    <h3>🎨 Design-to-Code & Interactive Media</h3>
+    <ul>
+      <li>Translating Figma, Photoshop, and Illustrator concepts into accessible, modular frontend code.</li>
+      <li>Building interactive tooling, procedural web graphics, and 2D/3D game systems in <strong>Godot</strong>.</li>
+    </ul>
+  </div>
+
+  <br clear="left"/>
+</div>
+
+---
 
 <h2>
   <img width="24" src="https://cdn-icons-png.flaticon.com/512/4946/4946348.png" alt="Stats">&nbsp;&nbsp;GitHub Activity
 </h2>
-
-<br>
 
 <div align="center">
   <a href="https://github.com/huement">
@@ -319,67 +366,6 @@ Driven by a genuine curiosity for how things work—and how they can work better
 
 <br>
 
-<h2>
-  <img width="60" src="https://cdn-icons-png.flaticon.com/512/18699/18699111.png" alt="Expertise">&nbsp;&nbsp;Areas of Expertise
-</h2>
-
-<div>
-    <div>
-      <img align="left" width="150" src="https://cdn-icons-png.flaticon.com/512/18146/18146504.png" alt="Full-Stack Engineering" />
-      <h3 align="right">⚙️ Full-Stack Systems Engineering</h3>
-      <p align="right">
-        End-to-end web architecture leveraging robust ecosystems like <strong>Laravel (PHP)</strong> and <strong>Django (Python)</strong>.<br>
-        Crafting fast, state-driven interfaces using <strong>Vue 3, React, TypeScript</strong>, and <strong>SCSS</strong>.<br>
-        Advanced data modeling, geospatial systems, and AI vector lookups with <strong>PostgreSQL, PostGIS</strong>, and <strong>PGVector</strong>.<br>
-        Designing highly scalable web services, WordPress solutions, and unified data layers using <strong>GraphQL</strong> and REST APIs.
-      </p>
-    </div>
-  
-
-  <br clear="right"/>
-
-  <div>
-    <img align="right" width="150" src="https://cdn-icons-png.flaticon.com/512/18122/18122520.png" alt="Mobile Development" />
-    <h3>📱 Cross-Platform Mobile Development</h3>
-    <ul>
-      <li>Building native iOS and Android applications utilizing the <strong>Apache Capacitor</strong> ecosystem.</li>
-      <li>Bridging modern web architectures (Vue, React) into fast, lightweight native app experiences.</li>
-      <li>Implementing platform-specific integrations and bridging native device APIs.</li>
-      <li>Optimizing web-to-native shell environments to ensure animations and interfaces feel fluid and natural.</li>
-    </ul>
-  </div>
-
-  <br clear="left"/>
-
-  <div>
-    <img align="left" width="150" src="https://cdn-icons-png.flaticon.com/512/18122/18122510.png" alt="Backend Development" />
-    <h3 align="right">⚙️ Backend Development</h3>
-    <p align="right">
-      Development of high-performance, scalable backend systems using Go<br>
-      Design and implementation of RESTful APIs and microservices<br>
-      Database architecture and query optimization<br>
-      Application of best practices for maintainable and efficient code
-    </p>
-  </div>
-  
-  <br clear="right"/>
-  <div>
-    <img align="right" width="150" src="https://cdn-icons-png.flaticon.com/512/18122/18122662.png" alt="UI Engineering" />
-    <h3>🎨 UI Engineering & Design-to-Code Execution</h3>
-    <ul>
-      <li>Translating high-fidelity designs (Figma, Photoshop, Illustrator) into pixel-perfect, accessible code.</li>
-      <li>Transforming static wireframes and mockups into interactive, interactive web and application views.</li>
-      <li>Streamlining the asset pipeline, utilizing tools like Premiere Pro and After Effects for advanced application media.</li>
-      <li>Bridging the gap between creative visual intent and clean, modular frontend engineering.</li>
-    </ul>
-  </div>
-  
-    
-  <br clear="left"/>
-  
-</div>
-
-<br clear="right"/>
-<br>
-
-
+<p align="center">
+  <em>If any of my open-source tools saved you some time, feel free to <a href="https://ko-fi.com/U1A7222617" target="_blank">buy me a coffee on Ko-fi</a>.</em>
+</p>
